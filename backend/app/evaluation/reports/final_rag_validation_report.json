@@ -1,0 +1,97 @@
+{
+  "task": "DocuSense AI Final RAG Validation",
+  "run_date": "2026-12-09",
+  "git_status": {
+    "available": false,
+    "reason": "The workspace and its immediate project directories are not Git repositories."
+  },
+  "preservation": {
+    "production_uploads_used": false,
+    "project_sqlite_databases_used": false,
+    "production_chroma_vectors_used": false,
+    "existing_evaluation_reports_overwritten": false,
+    "os_temp_chroma_database": "C:\\Users\\LENOVO\\AppData\\Local\\Temp\\chroma.sqlite3",
+    "os_temp_chroma_database_action": "Initialized during a shutdown-method probe and left intact."
+  },
+  "provider": {
+    "request_made_during_resumed_run": false,
+    "timeout_during_resumed_run": false,
+    "note": "The resumed run used offline local RAG validation. Earlier reports document 10/10 live Gemini SSE responses; those are historical results, not provider validation from this run."
+  },
+  "fixtures": [
+    "backend/app/evaluation/fixtures/final_rag_validation/docx_policy.docx",
+    "backend/app/evaluation/fixtures/final_rag_validation/txt_policy.txt",
+    "backend/app/evaluation/fixtures/final_rag_validation/team_red.txt",
+    "backend/app/evaluation/fixtures/final_rag_validation/team_blue.txt"
+  ],
+  "stages": [
+    {
+      "stage": 1,
+      "name": "Synthetic DOCX, TXT, and team documents",
+      "status": "PASS",
+      "evidence": "Four synthetic fixtures created."
+    },
+    {
+      "stage": 2,
+      "name": "DOCX extraction and retrieval",
+      "status": "PASS",
+      "evidence": "DOCX extracted, chunked, embedded, indexed in temporary storage; targeted retrieval returned expected archive evidence."
+    },
+    {
+      "stage": 3,
+      "name": "TXT extraction and retrieval",
+      "status": "PASS",
+      "evidence": "TXT extracted, chunked, embedded, indexed in temporary storage; targeted retrieval returned expected desk evidence."
+    },
+    {
+      "stage": 4,
+      "name": "Multi-document retrieval and cross-document question",
+      "status": "PASS",
+      "evidence": "Cross-document retrieval returned both team records and shared archive evidence."
+    },
+    {
+      "stage": 5,
+      "name": "Citations and unsupported-question handling",
+      "status": "PASS",
+      "evidence": "Source mapping validated; invalid source ID rejected; unsupported query with no evidence returned the no-context fallback. No live model answer was evaluated."
+    },
+    {
+      "stage": 6,
+      "name": "Two-user isolation",
+      "status": "PASS",
+      "evidence": "Two disposable users retrieved only their own indexed synthetic markers; cross-user listing, metadata, and retrieval probes found no foreign data. Disposable data cleaned up."
+    },
+    {
+      "stage": 7,
+      "name": "Backend regression and frontend production build",
+      "status": "PASS",
+      "backend": {
+        "command": "python -m unittest discover -s tests -v",
+        "passed": 84,
+        "duration_seconds": 21.559
+      },
+      "frontend": {
+        "command": "npm run build",
+        "status": "PASS",
+        "modules_transformed": 2288
+      }
+    }
+  ],
+  "limitations": [
+    "No live Gemini request was made during this resumed run.",
+    "Citation checks validate source mapping, not semantic entailment.",
+    "Human semantic review remains incomplete in prior reports.",
+    "Production Chroma vector count was not independently recounted during this run."
+  ],
+  "prior_reports_inspected": [
+    "day3_multi_document_retrieval_test_report.md",
+    "day3_user_isolation_regression_report.md",
+    "day4_live_gemini_validation_report.md",
+    "day4_citation_grounding_report.md",
+    "day4_conflicting_evidence_report.md",
+    "day4_retrieval_quality_report.md",
+    "day4_regression_test_report.md",
+    "day5_two_user_browser_isolation_report.md",
+    "day5_regression_report.md"
+  ]
+}

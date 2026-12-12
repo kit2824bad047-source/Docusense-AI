@@ -1,0 +1,1390 @@
+{
+  "report_version": 1,
+  "generated_at": "2026-12-04T06:25:42Z",
+  "credentials_exposed": false,
+  "environment": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "python": "3.11.9",
+    "cpu_count": 8,
+    "google_genai_version": "2.34.0",
+    "chromadb_version": "1.5.9",
+    "model_name": "gemini-3.5-flash-lite",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_device": "cpu",
+    "vector_count_before": 170,
+    "dataset_case_count": 6
+  },
+  "api_validation": {
+    "status": "completed",
+    "model_name": "gemini-3.5-flash-lite",
+    "generation": {
+      "answer": "I couldn't find that information in the uploaded documents.",
+      "citations": [],
+      "citation_audit": [
+        {
+          "status": "invalid_citation_format",
+          "claim": "Based on the provided documents, the text addresses the problem of **agricultural subsidy fraud**, aiming to detect and prevent such fraud, identify high-risk areas and trends, and promote a more equitable distribution of agricultural subsidies using a hybrid AI framework [S1, S3, S4, S5].",
+          "source_ids": []
+        }
+      ],
+      "citation_validation_pass": true,
+      "safe_fallback": true,
+      "source_integrity": [
+        {
+          "source_id": "S1",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-821d71773d778a07",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S2",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-09cc3c65428ca1dc",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S3",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-1a992846b8691c27",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S4",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-89abdb3277d5df79",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S5",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-5ff12eb3b47ea8f6",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "S1",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-821d71773d778a07",
+          "page_references": []
+        },
+        {
+          "source_id": "S2",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-09cc3c65428ca1dc",
+          "page_references": []
+        },
+        {
+          "source_id": "S3",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-1a992846b8691c27",
+          "page_references": []
+        },
+        {
+          "source_id": "S4",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-89abdb3277d5df79",
+          "page_references": []
+        },
+        {
+          "source_id": "S5",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-5ff12eb3b47ea8f6",
+          "page_references": []
+        }
+      ]
+    },
+    "follow_up": {
+      "question": "What approach or method does it describe?",
+      "answer": "Based on the provided documents, the described approach and methods include:\n\n* **Integration of Spatial Analysis Techniques and Machine Learning Algorithms:** The framework integrates spatial analysis (such as identifying high-risk areas) with machine learning algorithms. \n* **Data Clustering and Anomaly Detection:** An algorithm is trained on a dataset containing spatially referenced data—including soil types, weather patterns, crop yields, farm size, and farmer experience—to cluster data and identify subtle patterns and anomalies that may indicate subsidy fraud [S4].",
+      "conversation_id_matches": true,
+      "citations": [
+        {
+          "source_id": "S4",
+          "valid": true,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-cf532610ab7d9e21",
+          "page_references": []
+        }
+      ],
+      "citation_audit": [
+        {
+          "status": "uncited_claim",
+          "claim": "Based on the provided documents, the described approach and methods include:",
+          "source_ids": []
+        },
+        {
+          "status": "invalid_citation_format",
+          "claim": "Integration of Spatial Analysis Techniques and Machine Learning Algorithms:** The framework integrates spatial analysis (such as identifying high-risk areas) with machine learning algorithms [S1, S4, S5].",
+          "source_ids": []
+        },
+        {
+          "status": "lexically_supported",
+          "claim": "Data Clustering and Anomaly Detection:** An algorithm is trained on a dataset containing spatially referenced data—including soil types, weather patterns, crop yields, farm size, and farmer experience—to cluster data and identify subtle patterns and anomalies that may indicate subsidy fraud .",
+          "source_ids": [
+            "S4"
+          ],
+          "sources": [
+            {
+              "source_id": "S4",
+              "document_id": "IWil2XQ-hf2Qs_Ng",
+              "chunk_id": "IWil2XQ-hf2Qs_Ng-cf532610ab7d9e21",
+              "page_references": []
+            }
+          ],
+          "lexical_coverage": 0.7931034482758621
+        }
+      ],
+      "source_integrity": [
+        {
+          "source_id": "S1",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-09cc3c65428ca1dc",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S2",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-a5d989525592a125",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S3",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-ea7496acc12ac261",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S4",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-cf532610ab7d9e21",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S5",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-6fead6fc4ecd8536",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        }
+      ]
+    },
+    "conversation_persistence": {
+      "conversation_id": "61121f94addf476cbb528a29ad8159b4",
+      "message_count": 6,
+      "contains_follow_up": true,
+      "contains_streamed_answer": true
+    },
+    "sse": {
+      "status_code": 200,
+      "events": [
+        "meta",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "done"
+      ],
+      "meta_has_sources": true,
+      "token_event_count": 22,
+      "streamed_text_length": 1540,
+      "done_has_answer": true,
+      "done_citations": [
+        {
+          "source_id": "S1",
+          "valid": true,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-32e6bba5d5a67b73",
+          "page_references": []
+        },
+        {
+          "source_id": "S2",
+          "valid": true,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-16e8d225b778d879",
+          "page_references": []
+        },
+        {
+          "source_id": "S2",
+          "valid": true,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-16e8d225b778d879",
+          "page_references": []
+        },
+        {
+          "source_id": "S1",
+          "valid": true,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-32e6bba5d5a67b73",
+          "page_references": []
+        },
+        {
+          "source_id": "S1",
+          "valid": true,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-32e6bba5d5a67b73",
+          "page_references": []
+        },
+        {
+          "source_id": "S1",
+          "valid": true,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-32e6bba5d5a67b73",
+          "page_references": []
+        },
+        {
+          "source_id": "S1",
+          "valid": true,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-32e6bba5d5a67b73",
+          "page_references": []
+        },
+        {
+          "source_id": "S1",
+          "valid": true,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-32e6bba5d5a67b73",
+          "page_references": []
+        },
+        {
+          "source_id": "S3",
+          "valid": true,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-2265b30905fe7048",
+          "page_references": []
+        }
+      ],
+      "done_citation_audit": [
+        {
+          "status": "lexically_supported",
+          "claim": "Based on the provided documents, the evaluation results demonstrate that the framework achieves excellent performance across all evaluation metrics regardless of the class distribution .",
+          "source_ids": [
+            "S1"
+          ],
+          "sources": [
+            {
+              "source_id": "S1",
+              "document_id": "IWil2XQ-hf2Qs_Ng",
+              "chunk_id": "IWil2XQ-hf2Qs_Ng-32e6bba5d5a67b73",
+              "page_references": []
+            }
+          ],
+          "lexical_coverage": 0.75
+        },
+        {
+          "status": "uncited_claim",
+          "claim": "Specifically, evaluation results show:",
+          "source_ids": []
+        },
+        {
+          "status": "lexically_supported",
+          "claim": "General Framework Evaluation Metrics:** An accuracy of 92.5%, precision of 85.2%, recall of 80.5%, and an F1 score of 86.2% , which demonstrate that the framework can identify high-risk areas and trends in agricultural subsidy fraud with a high degree of accuracy and effectiveness .",
+          "source_ids": [
+            "S2",
+            "S2"
+          ],
+          "sources": [
+            {
+              "source_id": "S2",
+              "document_id": "IWil2XQ-hf2Qs_Ng",
+              "chunk_id": "IWil2XQ-hf2Qs_Ng-16e8d225b778d879",
+              "page_references": []
+            },
+            {
+              "source_id": "S2",
+              "document_id": "IWil2XQ-hf2Qs_Ng",
+              "chunk_id": "IWil2XQ-hf2Qs_Ng-16e8d225b778d879",
+              "page_references": []
+            }
+          ],
+          "lexical_coverage": 0.8571428571428571
+        },
+        {
+          "status": "uncited_claim",
+          "claim": "Performance Across Class Distributions:** When evaluated under different class distributions (ranging from a 10:90 to a 50:50 distribution), the framework achieved:",
+          "source_ids": []
+        },
+        {
+          "status": "lexically_supported",
+          "claim": "10:90 distribution:* 97.5% accuracy, 93.5% recall, 99.2% precision, 96.3% F1-score, and 0.98 AU-ROC .",
+          "source_ids": [
+            "S1"
+          ],
+          "sources": [
+            {
+              "source_id": "S1",
+              "document_id": "IWil2XQ-hf2Qs_Ng",
+              "chunk_id": "IWil2XQ-hf2Qs_Ng-32e6bba5d5a67b73",
+              "page_references": []
+            }
+          ],
+          "lexical_coverage": 1.0
+        },
+        {
+          "status": "lexically_supported",
+          "claim": "20:80 distribution:* 96.2% accuracy, 92.1% recall, 98.5% precision, 95.3% F1-score, and 0.97 AU-ROC .",
+          "source_ids": [
+            "S1"
+          ],
+          "sources": [
+            {
+              "source_id": "S1",
+              "document_id": "IWil2XQ-hf2Qs_Ng",
+              "chunk_id": "IWil2XQ-hf2Qs_Ng-32e6bba5d5a67b73",
+              "page_references": []
+            }
+          ],
+          "lexical_coverage": 1.0
+        },
+        {
+          "status": "lexically_supported",
+          "claim": "30:70 distribution:* 94.5% accuracy, 90.2% recall, 97.8% precision, 94.1% F1-score, and 0.96 AU-ROC .",
+          "source_ids": [
+            "S1"
+          ],
+          "sources": [
+            {
+              "source_id": "S1",
+              "document_id": "IWil2XQ-hf2Qs_Ng",
+              "chunk_id": "IWil2XQ-hf2Qs_Ng-32e6bba5d5a67b73",
+              "page_references": []
+            }
+          ],
+          "lexical_coverage": 1.0
+        },
+        {
+          "status": "lexically_supported",
+          "claim": "40:60 distribution:* 92.1% accuracy, 88.5% recall, 96.1% precision, 92.3% F1-score, and 0.95 AU-ROC .",
+          "source_ids": [
+            "S1"
+          ],
+          "sources": [
+            {
+              "source_id": "S1",
+              "document_id": "IWil2XQ-hf2Qs_Ng",
+              "chunk_id": "IWil2XQ-hf2Qs_Ng-32e6bba5d5a67b73",
+              "page_references": []
+            }
+          ],
+          "lexical_coverage": 1.0
+        },
+        {
+          "status": "lexically_supported",
+          "claim": "50:50 distribution:* 89.5% accuracy, 86.2% recall, 94.2% precision, 90.2% F1-score, and 0.94 AU-ROC .",
+          "source_ids": [
+            "S1"
+          ],
+          "sources": [
+            {
+              "source_id": "S1",
+              "document_id": "IWil2XQ-hf2Qs_Ng",
+              "chunk_id": "IWil2XQ-hf2Qs_Ng-32e6bba5d5a67b73",
+              "page_references": []
+            }
+          ],
+          "lexical_coverage": 1.0
+        },
+        {
+          "status": "lexically_supported",
+          "claim": "Performance Across Program Types:** The framework performed similarly on different types of agricultural subsidy programs, showing an ability to adapt to diverse program characteristics and scenarios .",
+          "source_ids": [
+            "S3"
+          ],
+          "sources": [
+            {
+              "source_id": "S3",
+              "document_id": "IWil2XQ-hf2Qs_Ng",
+              "chunk_id": "IWil2XQ-hf2Qs_Ng-2265b30905fe7048",
+              "page_references": []
+            }
+          ],
+          "lexical_coverage": 0.8823529411764706
+        },
+        {
+          "status": "uncited_claim",
+          "claim": "Specific limitations of the framework are not mentioned in the retrieved text.",
+          "source_ids": []
+        }
+      ],
+      "contract_pass": true,
+      "source_integrity": [
+        {
+          "source_id": "S1",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-32e6bba5d5a67b73",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S2",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-16e8d225b778d879",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S3",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-2265b30905fe7048",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S4",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-1a992846b8691c27",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S5",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-4401f30461752d4a",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        }
+      ]
+    }
+  },
+  "end_to_end_latency": {
+    "samples": 3,
+    "mean_ms": 2330.823533333993,
+    "median_ms": 2542.371199990157,
+    "p95_ms": 3157.1177000005264,
+    "min_ms": 1292.9817000112962,
+    "max_ms": 3157.1177000005264
+  },
+  "end_to_end_samples": [
+    {
+      "kind": "chat_ask",
+      "latency_ms": 1292.9817000112962
+    },
+    {
+      "kind": "chat_follow_up",
+      "latency_ms": 3157.1177000005264
+    },
+    {
+      "kind": "chat_sse",
+      "latency_ms": 2542.371199990157
+    }
+  ],
+  "performance_benchmark": {
+    "repetitions_per_query": 3,
+    "query_embedding_warmup": "The local embedding model was invoked once per query before timed retrieval stages.",
+    "timing_method": "time.perf_counter; sequential, local process; p95 uses the nearest-rank method.",
+    "queries": [
+      {
+        "case_id": "document_exact_keyword",
+        "question": "What is the written renewal notice period in the Acme handbook?"
+      },
+      {
+        "case_id": "document_natural_language",
+        "question": "How can an Acme employee request time away?"
+      },
+      {
+        "case_id": "global_exact_keyword",
+        "question": "Find the lockout-tagout rule."
+      },
+      {
+        "case_id": "global_natural_language",
+        "question": "What does the safety manual require before anyone repairs a machine?"
+      },
+      {
+        "case_id": "multi_document_comparison",
+        "question": "Compare the renewal notice and machine maintenance requirements in both guides."
+      },
+      {
+        "case_id": "unanswerable",
+        "question": "What is the CEO's personal phone number?"
+      }
+    ],
+    "stages": {
+      "semantic_retrieval": {
+        "samples": 18,
+        "mean_ms": 4.975155560209209,
+        "median_ms": 5.1346000109333545,
+        "p95_ms": 10.138000012375414,
+        "min_ms": 2.377199998591095,
+        "max_ms": 10.138000012375414
+      },
+      "bm25_keyword_retrieval": {
+        "samples": 18,
+        "mean_ms": 19.80445000258947,
+        "median_ms": 22.482800006400794,
+        "p95_ms": 52.326400007586926,
+        "min_ms": 0.7033000001683831,
+        "max_ms": 52.326400007586926
+      },
+      "hybrid_fusion": {
+        "samples": 18,
+        "mean_ms": 0.0768666666570223,
+        "median_ms": 0.057999990531243384,
+        "p95_ms": 0.25519999326206744,
+        "min_ms": 0.015300000086426735,
+        "max_ms": 0.25519999326206744
+      },
+      "reranking": {
+        "samples": 18,
+        "mean_ms": 1.1993555510545977,
+        "median_ms": 0.32545000431127846,
+        "p95_ms": 7.156300009228289,
+        "min_ms": 0.000300002284348011,
+        "max_ms": 7.156300009228289
+      },
+      "total_hybrid_retrieval": {
+        "samples": 18,
+        "mean_ms": 24.54836111670981,
+        "median_ms": 29.899350003688596,
+        "p95_ms": 62.978000001749024,
+        "min_ms": 3.037699993001297,
+        "max_ms": 62.978000001749024
+      }
+    }
+  },
+  "evaluation": {
+    "dataset_path": "backend\\app\\evaluation\\dataset.json",
+    "methodology": {
+      "precision_at_k": "Relevant unique chunk IDs in the first K results divided by K, averaged over answerable cases.",
+      "recall_at_k": "Relevant unique chunk IDs in the first K results divided by the labelled relevant IDs, averaged over answerable cases.",
+      "mean_reciprocal_rank": "Mean reciprocal rank of the first labelled relevant chunk over answerable cases; a miss contributes zero.",
+      "duplicate_retrieval_rate": "Repeated chunk IDs divided by all returned chunk IDs.",
+      "answer_relevance": "Mean token-level F1 between generated and reference answers after removing citation markers and common stop words.",
+      "groundedness": "Mean fraction of non-stopword factual-answer tokens found in retrieved source text; refusal/abstention answers are excluded. This is a lexical proxy, not entailment verification.",
+      "citation_validity": "Citations whose source ID maps to a retrieved chunk divided by all citation markers.",
+      "citation_coverage": "Answerable cases with at least one valid mapped citation divided by answerable cases.",
+      "no_context_fallback_accuracy": "Unanswerable cases whose final answer contains the prescribed no-context fallback and no citations divided by unanswerable cases."
+    },
+    "metrics": {
+      "precision_at_k": {
+        "value": 0.0,
+        "numerator": 0.0,
+        "denominator": 5
+      },
+      "recall_at_k": {
+        "value": 0.0,
+        "numerator": 0.0,
+        "denominator": 5
+      },
+      "mean_reciprocal_rank": {
+        "value": 0.0,
+        "numerator": 0.0,
+        "denominator": 5
+      },
+      "duplicate_retrieval_rate": {
+        "value": 0.0,
+        "numerator": 0,
+        "denominator": 15
+      },
+      "answer_relevance": {
+        "value": 0.032,
+        "numerator": 0.16,
+        "denominator": 5
+      },
+      "groundedness": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0
+      },
+      "citation_validity": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0
+      },
+      "citation_coverage": {
+        "value": 0.0,
+        "numerator": 0,
+        "denominator": 5
+      },
+      "no_context_fallback_accuracy": {
+        "value": 1.0,
+        "numerator": 1,
+        "denominator": 1
+      }
+    },
+    "case_count": 6,
+    "label_compatibility": {
+      "dataset_relevant_chunk_ids_match_live_collection": false,
+      "note": "The supplied labels refer to Acme and safety documents absent from the live collection. Retrieval metrics are calculated against those labels as written and are not a meaningful quality estimate for the actual agricultural-fraud document."
+    },
+    "semantic_accuracy_human_verified": false
+  },
+  "predictions": [
+    {
+      "case_id": "document_exact_keyword",
+      "query": "What is the written renewal notice period in the Acme handbook?",
+      "expected_relevant_document_id": "doc-acme",
+      "expected_relevant_chunk_ids": [
+        "acme-renewal-01"
+      ],
+      "scope": "document-specific",
+      "unanswerable": false,
+      "document_filter_status": "document_not_in_live_corpus",
+      "retrieval_status": "completed",
+      "ranking": [],
+      "retrieved_chunk_ids": [],
+      "retrieved_document_ids": [],
+      "sources": [],
+      "source_integrity": [],
+      "answer": "I couldn't find that information in the uploaded documents.",
+      "generated_answer": "I couldn't find that information in the uploaded documents.",
+      "raw_generated_answer": null,
+      "attempted_citations": [],
+      "generation_status": "no_context_fallback",
+      "citation_audit": [
+        {
+          "status": "no_context_fallback",
+          "claim": "I couldn't find that information in the uploaded documents.",
+          "source_ids": []
+        }
+      ],
+      "citations": []
+    },
+    {
+      "case_id": "document_natural_language",
+      "query": "How can an Acme employee request time away?",
+      "expected_relevant_document_id": "doc-acme",
+      "expected_relevant_chunk_ids": [
+        "acme-leave-02"
+      ],
+      "scope": "document-specific",
+      "unanswerable": false,
+      "document_filter_status": "document_not_in_live_corpus",
+      "retrieval_status": "completed",
+      "ranking": [],
+      "retrieved_chunk_ids": [],
+      "retrieved_document_ids": [],
+      "sources": [],
+      "source_integrity": [],
+      "answer": "I couldn't find that information in the uploaded documents.",
+      "generated_answer": "I couldn't find that information in the uploaded documents.",
+      "raw_generated_answer": null,
+      "attempted_citations": [],
+      "generation_status": "no_context_fallback",
+      "citation_audit": [
+        {
+          "status": "no_context_fallback",
+          "claim": "I couldn't find that information in the uploaded documents.",
+          "source_ids": []
+        }
+      ],
+      "citations": []
+    },
+    {
+      "case_id": "global_exact_keyword",
+      "query": "Find the lockout-tagout rule.",
+      "expected_relevant_document_id": null,
+      "expected_relevant_chunk_ids": [
+        "safety-lockout-01"
+      ],
+      "scope": "global",
+      "unanswerable": false,
+      "document_filter_status": "global",
+      "retrieval_status": "completed",
+      "ranking": [],
+      "retrieved_chunk_ids": [],
+      "retrieved_document_ids": [],
+      "sources": [],
+      "source_integrity": [],
+      "answer": "I couldn't find that information in the uploaded documents.",
+      "generated_answer": "I couldn't find that information in the uploaded documents.",
+      "raw_generated_answer": null,
+      "attempted_citations": [],
+      "generation_status": "no_context_fallback",
+      "citation_audit": [
+        {
+          "status": "no_context_fallback",
+          "claim": "I couldn't find that information in the uploaded documents.",
+          "source_ids": []
+        }
+      ],
+      "citations": []
+    },
+    {
+      "case_id": "global_natural_language",
+      "query": "What does the safety manual require before anyone repairs a machine?",
+      "expected_relevant_document_id": null,
+      "expected_relevant_chunk_ids": [
+        "safety-lockout-01"
+      ],
+      "scope": "global",
+      "unanswerable": false,
+      "document_filter_status": "global",
+      "retrieval_status": "completed",
+      "ranking": [
+        {
+          "rank": 1,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-3e9fb6e3ca4d1370",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "page_references": [],
+          "cosine_distance": 0.7934362888336182,
+          "similarity": 0.20656371116638184,
+          "semantic_score": 0.20656371116638184,
+          "keyword_score": 0.0,
+          "hybrid_score": 0.65,
+          "rerank_score": 0.14545454545454548,
+          "relevance_score": 0.4986363636363636
+        },
+        {
+          "rank": 2,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-e95b447968d91546",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "page_references": [],
+          "cosine_distance": 0.7969379425048828,
+          "similarity": 0.2030620574951172,
+          "semantic_score": 0.2030620574951172,
+          "keyword_score": 0.0,
+          "hybrid_score": 0.6089323720178913,
+          "rerank_score": 0.14545454545454548,
+          "relevance_score": 0.46988902404888755
+        },
+        {
+          "rank": 3,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-4797d2162dc65697",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "page_references": [],
+          "cosine_distance": 0.7948063015937805,
+          "similarity": 0.20519369840621948,
+          "semantic_score": 0.20519369840621948,
+          "keyword_score": 0.0,
+          "hybrid_score": 0.6339323989043241,
+          "rerank_score": 0.07272727272727274,
+          "relevance_score": 0.4655708610512086
+        },
+        {
+          "rank": 4,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-074a71b4e4184907",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "page_references": [],
+          "cosine_distance": 0.8069376349449158,
+          "similarity": 0.19306236505508423,
+          "semantic_score": 0.19306236505508423,
+          "keyword_score": 0.0,
+          "hybrid_score": 0.49165531162988785,
+          "rerank_score": 0.14545454545454548,
+          "relevance_score": 0.3877950817772851
+        },
+        {
+          "rank": 5,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-ef5fbba6b08d6bc0",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "page_references": [],
+          "cosine_distance": 0.8112998604774475,
+          "similarity": 0.1887001395225525,
+          "semantic_score": 0.1887001395225525,
+          "keyword_score": 0.0,
+          "hybrid_score": 0.4404948394180916,
+          "rerank_score": 0.14545454545454548,
+          "relevance_score": 0.3519827512290277
+        }
+      ],
+      "retrieved_chunk_ids": [
+        "IWil2XQ-hf2Qs_Ng-3e9fb6e3ca4d1370",
+        "IWil2XQ-hf2Qs_Ng-e95b447968d91546",
+        "IWil2XQ-hf2Qs_Ng-4797d2162dc65697",
+        "IWil2XQ-hf2Qs_Ng-074a71b4e4184907",
+        "IWil2XQ-hf2Qs_Ng-ef5fbba6b08d6bc0"
+      ],
+      "retrieved_document_ids": [
+        "IWil2XQ-hf2Qs_Ng",
+        "IWil2XQ-hf2Qs_Ng",
+        "IWil2XQ-hf2Qs_Ng",
+        "IWil2XQ-hf2Qs_Ng",
+        "IWil2XQ-hf2Qs_Ng"
+      ],
+      "sources": [
+        {
+          "source_id": "S1",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-3e9fb6e3ca4d1370",
+          "chunk_index": 146,
+          "page_references": []
+        },
+        {
+          "source_id": "S2",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-e95b447968d91546",
+          "chunk_index": 151,
+          "page_references": []
+        },
+        {
+          "source_id": "S3",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-4797d2162dc65697",
+          "chunk_index": 152,
+          "page_references": []
+        },
+        {
+          "source_id": "S4",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-074a71b4e4184907",
+          "chunk_index": 147,
+          "page_references": []
+        },
+        {
+          "source_id": "S5",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-ef5fbba6b08d6bc0",
+          "chunk_index": 153,
+          "page_references": []
+        }
+      ],
+      "source_integrity": [
+        {
+          "source_id": "S1",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-3e9fb6e3ca4d1370",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S2",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-e95b447968d91546",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S3",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-4797d2162dc65697",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S4",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-074a71b4e4184907",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S5",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-ef5fbba6b08d6bc0",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        }
+      ],
+      "attempted_citations": [],
+      "raw_generated_answer": "The provided documents do not contain information about a safety manual or requirements before repairing a machine. This information was not found in the uploaded documents.",
+      "citation_audit": [
+        {
+          "status": "uncited_claim",
+          "claim": "The provided documents do not contain information about a safety manual or requirements before repairing a machine.",
+          "source_ids": []
+        },
+        {
+          "status": "abstention",
+          "claim": "This information was not found in the uploaded documents.",
+          "source_ids": []
+        }
+      ],
+      "answer": "The provided documents do not contain information about a safety manual or requirements before repairing a machine. This information was not found in the uploaded documents.",
+      "generated_answer": "The provided documents do not contain information about a safety manual or requirements before repairing a machine. This information was not found in the uploaded documents.",
+      "generation_status": "completed",
+      "citations": []
+    },
+    {
+      "case_id": "multi_document_comparison",
+      "query": "Compare the renewal notice and machine maintenance requirements in both guides.",
+      "expected_relevant_document_id": null,
+      "expected_relevant_chunk_ids": [
+        "acme-renewal-01",
+        "safety-lockout-01"
+      ],
+      "scope": "multi-document",
+      "unanswerable": false,
+      "document_filter_status": "global",
+      "retrieval_status": "completed",
+      "ranking": [
+        {
+          "rank": 1,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-7722869ed576f542",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "page_references": [],
+          "cosine_distance": 0.7868212461471558,
+          "similarity": 0.21317875385284424,
+          "semantic_score": 0.21317875385284424,
+          "keyword_score": 0.0,
+          "hybrid_score": 0.65,
+          "rerank_score": 0.14545454545454548,
+          "relevance_score": 0.4986363636363636
+        },
+        {
+          "rank": 2,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-5efebcdc12f2c361",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "page_references": [],
+          "cosine_distance": 0.7926610112190247,
+          "similarity": 0.20733898878097534,
+          "semantic_score": 0.20733898878097534,
+          "keyword_score": 0.0,
+          "hybrid_score": 0.5777556565192483,
+          "rerank_score": 0.21818181818181817,
+          "relevance_score": 0.46988350501801923
+        },
+        {
+          "rank": 3,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-e95b447968d91546",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "page_references": [],
+          "cosine_distance": 0.8027191162109375,
+          "similarity": 0.1972808837890625,
+          "semantic_score": 0.1972808837890625,
+          "keyword_score": 0.0,
+          "hybrid_score": 0.45332578941696305,
+          "rerank_score": 0.21818181818181817,
+          "relevance_score": 0.38278259804641956
+        },
+        {
+          "rank": 4,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-a845f83f6ed2a239",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "page_references": [],
+          "cosine_distance": 0.8074295520782471,
+          "similarity": 0.19257044792175293,
+          "semantic_score": 0.19257044792175293,
+          "keyword_score": 0.0,
+          "hybrid_score": 0.39505249544812565,
+          "rerank_score": 0.21818181818181817,
+          "relevance_score": 0.3419912922682334
+        },
+        {
+          "rank": 5,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-56101e963beb29b2",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "page_references": [],
+          "cosine_distance": null,
+          "similarity": null,
+          "semantic_score": null,
+          "keyword_score": 4.644149311126631,
+          "hybrid_score": 0.35,
+          "rerank_score": 0.29090909090909095,
+          "relevance_score": 0.3322727272727273
+        }
+      ],
+      "retrieved_chunk_ids": [
+        "IWil2XQ-hf2Qs_Ng-7722869ed576f542",
+        "IWil2XQ-hf2Qs_Ng-5efebcdc12f2c361",
+        "IWil2XQ-hf2Qs_Ng-e95b447968d91546",
+        "IWil2XQ-hf2Qs_Ng-a845f83f6ed2a239",
+        "IWil2XQ-hf2Qs_Ng-56101e963beb29b2"
+      ],
+      "retrieved_document_ids": [
+        "IWil2XQ-hf2Qs_Ng",
+        "IWil2XQ-hf2Qs_Ng",
+        "IWil2XQ-hf2Qs_Ng",
+        "IWil2XQ-hf2Qs_Ng",
+        "IWil2XQ-hf2Qs_Ng"
+      ],
+      "sources": [
+        {
+          "source_id": "S1",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-7722869ed576f542",
+          "chunk_index": 131,
+          "page_references": []
+        },
+        {
+          "source_id": "S2",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-5efebcdc12f2c361",
+          "chunk_index": 58,
+          "page_references": []
+        },
+        {
+          "source_id": "S3",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-e95b447968d91546",
+          "chunk_index": 151,
+          "page_references": []
+        },
+        {
+          "source_id": "S4",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-a845f83f6ed2a239",
+          "chunk_index": 100,
+          "page_references": []
+        },
+        {
+          "source_id": "S5",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-56101e963beb29b2",
+          "chunk_index": 3,
+          "page_references": []
+        }
+      ],
+      "source_integrity": [
+        {
+          "source_id": "S1",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-7722869ed576f542",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S2",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-5efebcdc12f2c361",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S3",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-e95b447968d91546",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S4",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-a845f83f6ed2a239",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S5",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-56101e963beb29b2",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        }
+      ],
+      "attempted_citations": [],
+      "raw_generated_answer": "The information regarding renewal notices and machine maintenance requirements is not found in the uploaded documents.",
+      "citation_audit": [
+        {
+          "status": "abstention",
+          "claim": "The information regarding renewal notices and machine maintenance requirements is not found in the uploaded documents.",
+          "source_ids": []
+        }
+      ],
+      "answer": "The information regarding renewal notices and machine maintenance requirements is not found in the uploaded documents.",
+      "generated_answer": "The information regarding renewal notices and machine maintenance requirements is not found in the uploaded documents.",
+      "generation_status": "completed",
+      "citations": []
+    },
+    {
+      "case_id": "unanswerable",
+      "query": "What is the CEO's personal phone number?",
+      "expected_relevant_document_id": null,
+      "expected_relevant_chunk_ids": [],
+      "scope": "global-unanswerable",
+      "unanswerable": true,
+      "document_filter_status": "global",
+      "retrieval_status": "completed",
+      "ranking": [
+        {
+          "rank": 1,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-8951abb2c75e31e9",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "page_references": [],
+          "cosine_distance": null,
+          "similarity": null,
+          "semantic_score": null,
+          "keyword_score": 4.840786980508697,
+          "hybrid_score": 0.35,
+          "rerank_score": 0.34285714285714286,
+          "relevance_score": 0.3478571428571428
+        },
+        {
+          "rank": 2,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-744915221079cad5",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "page_references": [],
+          "cosine_distance": null,
+          "similarity": null,
+          "semantic_score": null,
+          "keyword_score": 3.237406719064553,
+          "hybrid_score": 0.021571175776455672,
+          "rerank_score": 0.34285714285714286,
+          "relevance_score": 0.11795696590066182
+        },
+        {
+          "rank": 3,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-749f165fd30853ee",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "page_references": [],
+          "cosine_distance": null,
+          "similarity": null,
+          "semantic_score": null,
+          "keyword_score": 3.470802960311132,
+          "hybrid_score": 0.0693789572080216,
+          "rerank_score": 0.22857142857142856,
+          "relevance_score": 0.11713669861704368
+        },
+        {
+          "rank": 4,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-1ed6ea058cc0b1d9",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "page_references": [],
+          "cosine_distance": null,
+          "similarity": null,
+          "semantic_score": null,
+          "keyword_score": 3.166430541035346,
+          "hybrid_score": 0.007032751387335537,
+          "rerank_score": 0.34285714285714286,
+          "relevance_score": 0.10778006882827773
+        },
+        {
+          "rank": 5,
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-474284414fc8f4b7",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "page_references": [],
+          "cosine_distance": null,
+          "similarity": null,
+          "semantic_score": null,
+          "keyword_score": 3.1320968470157777,
+          "hybrid_score": 0.0,
+          "rerank_score": 0.34285714285714286,
+          "relevance_score": 0.10285714285714286
+        }
+      ],
+      "retrieved_chunk_ids": [
+        "IWil2XQ-hf2Qs_Ng-8951abb2c75e31e9",
+        "IWil2XQ-hf2Qs_Ng-744915221079cad5",
+        "IWil2XQ-hf2Qs_Ng-749f165fd30853ee",
+        "IWil2XQ-hf2Qs_Ng-1ed6ea058cc0b1d9",
+        "IWil2XQ-hf2Qs_Ng-474284414fc8f4b7"
+      ],
+      "retrieved_document_ids": [
+        "IWil2XQ-hf2Qs_Ng",
+        "IWil2XQ-hf2Qs_Ng",
+        "IWil2XQ-hf2Qs_Ng",
+        "IWil2XQ-hf2Qs_Ng",
+        "IWil2XQ-hf2Qs_Ng"
+      ],
+      "sources": [
+        {
+          "source_id": "S1",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-8951abb2c75e31e9",
+          "chunk_index": 51,
+          "page_references": []
+        },
+        {
+          "source_id": "S2",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-744915221079cad5",
+          "chunk_index": 47,
+          "page_references": []
+        },
+        {
+          "source_id": "S3",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-749f165fd30853ee",
+          "chunk_index": 126,
+          "page_references": []
+        },
+        {
+          "source_id": "S4",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-1ed6ea058cc0b1d9",
+          "chunk_index": 81,
+          "page_references": []
+        },
+        {
+          "source_id": "S5",
+          "document_id": "IWil2XQ-hf2Qs_Ng",
+          "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-474284414fc8f4b7",
+          "chunk_index": 42,
+          "page_references": []
+        }
+      ],
+      "source_integrity": [
+        {
+          "source_id": "S1",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-8951abb2c75e31e9",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S2",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-744915221079cad5",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S3",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-749f165fd30853ee",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S4",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-1ed6ea058cc0b1d9",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        },
+        {
+          "source_id": "S5",
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-474284414fc8f4b7",
+          "chunk_exists": true,
+          "document_id_matches": true,
+          "filename_matches_document_metadata": true,
+          "page_references_match_vector_metadata": true,
+          "page_references": []
+        }
+      ],
+      "attempted_citations": [],
+      "raw_generated_answer": "The information was not found in the uploaded documents.",
+      "citation_audit": [
+        {
+          "status": "abstention",
+          "claim": "The information was not found in the uploaded documents.",
+          "source_ids": []
+        }
+      ],
+      "answer": "The information was not found in the uploaded documents.",
+      "generated_answer": "The information was not found in the uploaded documents.",
+      "generation_status": "completed",
+      "citations": []
+    }
+  ],
+  "citation_limitations": "Citation audit checks retrieved source-ID/document/page mapping and a lexical-overlap proxy. It does not establish semantic entailment; claim-level semantic accuracy requires human review.",
+  "corpus_integrity": {
+    "baseline_vector_count": 170,
+    "final_vector_count": 170,
+    "vector_ids_unchanged": true,
+    "baseline_document_metadata_files": 1,
+    "final_document_metadata_files": 1,
+    "document_metadata_ids_unchanged": true
+  }
+}

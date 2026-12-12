@@ -1,0 +1,388 @@
+{
+  "phase": "Day 4",
+  "generated_at": "2026-12-05T08:14:09Z",
+  "retrieval": {
+    "dataset": "day4_multi_document_dataset.json",
+    "synthetic": true,
+    "denominators": {
+      "answerable_cases": 8,
+      "insufficient_or_unanswerable_cases": 2
+    },
+    "retrieval_success_count": 8,
+    "retrieval_success_rate": 1.0,
+    "mrr": 0.875,
+    "rows": [
+      {
+        "case_id": "single_a_accuracy",
+        "category": "single_document",
+        "query": "What accuracy does Report A state?",
+        "expected_filenames": [
+          "Report A.pdf"
+        ],
+        "actual_filenames": [
+          "Report A.pdf",
+          "Report B.docx"
+        ],
+        "actual_chunk_ids": [
+          "doc-a-f53a71f1a001b369",
+          "doc-b-ffdba7632746c993"
+        ],
+        "ranking_positions": {
+          "Report A.pdf": 1
+        },
+        "evidence_retrieved": true,
+        "semantic_result_count": 2,
+        "keyword_result_count": 2,
+        "hybrid_result_count": 2
+      },
+      {
+        "case_id": "single_b_accuracy",
+        "category": "single_document",
+        "query": "What accuracy does Report B state?",
+        "expected_filenames": [
+          "Report B.docx"
+        ],
+        "actual_filenames": [
+          "Report A.pdf",
+          "Report B.docx"
+        ],
+        "actual_chunk_ids": [
+          "doc-a-f53a71f1a001b369",
+          "doc-b-ffdba7632746c993"
+        ],
+        "ranking_positions": {
+          "Report B.docx": 2
+        },
+        "evidence_retrieved": true,
+        "semantic_result_count": 2,
+        "keyword_result_count": 2,
+        "hybrid_result_count": 2
+      },
+      {
+        "case_id": "cross_common",
+        "category": "common_findings",
+        "query": "What common finding appears across both reports?",
+        "expected_filenames": [
+          "Report A.pdf",
+          "Report B.docx"
+        ],
+        "actual_filenames": [
+          "Report A.pdf",
+          "Report B.docx"
+        ],
+        "actual_chunk_ids": [
+          "doc-a-f53a71f1a001b369",
+          "doc-b-ffdba7632746c993"
+        ],
+        "ranking_positions": {
+          "Report A.pdf": 1,
+          "Report B.docx": 2
+        },
+        "evidence_retrieved": true,
+        "semantic_result_count": 2,
+        "keyword_result_count": 2,
+        "hybrid_result_count": 2
+      },
+      {
+        "case_id": "cross_difference",
+        "category": "comparison",
+        "query": "Compare the reported accuracy values in both reports.",
+        "expected_filenames": [
+          "Report A.pdf",
+          "Report B.docx"
+        ],
+        "actual_filenames": [
+          "Report A.pdf",
+          "Report B.docx"
+        ],
+        "actual_chunk_ids": [
+          "doc-a-f53a71f1a001b369",
+          "doc-b-ffdba7632746c993"
+        ],
+        "ranking_positions": {
+          "Report A.pdf": 1,
+          "Report B.docx": 2
+        },
+        "evidence_retrieved": true,
+        "semantic_result_count": 2,
+        "keyword_result_count": 2,
+        "hybrid_result_count": 2
+      },
+      {
+        "case_id": "conflict_values",
+        "category": "conflicting_values",
+        "query": "Why are the two accuracy values conflicting?",
+        "expected_filenames": [
+          "Report A.pdf",
+          "Report B.docx"
+        ],
+        "actual_filenames": [
+          "Report A.pdf",
+          "Report B.docx"
+        ],
+        "actual_chunk_ids": [
+          "doc-a-f53a71f1a001b369",
+          "doc-b-ffdba7632746c993"
+        ],
+        "ranking_positions": {
+          "Report A.pdf": 1,
+          "Report B.docx": 2
+        },
+        "evidence_retrieved": true,
+        "semantic_result_count": 2,
+        "keyword_result_count": 2,
+        "hybrid_result_count": 2
+      },
+      {
+        "case_id": "table_result",
+        "category": "table",
+        "query": "What table value is reported for soil type?",
+        "expected_filenames": [
+          "Report A.pdf"
+        ],
+        "actual_filenames": [
+          "Report A.pdf",
+          "Report B.docx"
+        ],
+        "actual_chunk_ids": [
+          "doc-a-f53a71f1a001b369",
+          "doc-b-ffdba7632746c993"
+        ],
+        "ranking_positions": {
+          "Report A.pdf": 1
+        },
+        "evidence_retrieved": true,
+        "semantic_result_count": 2,
+        "keyword_result_count": 1,
+        "hybrid_result_count": 2
+      },
+      {
+        "case_id": "page_result",
+        "category": "pdf_page",
+        "query": "On which PDF page is the accuracy stated?",
+        "expected_filenames": [
+          "Report A.pdf"
+        ],
+        "actual_filenames": [
+          "Report A.pdf",
+          "Report B.docx"
+        ],
+        "actual_chunk_ids": [
+          "doc-a-f53a71f1a001b369",
+          "doc-b-ffdba7632746c993"
+        ],
+        "ranking_positions": {
+          "Report A.pdf": 1
+        },
+        "evidence_retrieved": true,
+        "semantic_result_count": 2,
+        "keyword_result_count": 2,
+        "hybrid_result_count": 2
+      },
+      {
+        "case_id": "missing_value",
+        "category": "insufficient_evidence",
+        "query": "What is the DOI of Report B?",
+        "expected_filenames": [],
+        "actual_filenames": [
+          "Report A.pdf",
+          "Report B.docx"
+        ],
+        "actual_chunk_ids": [
+          "doc-a-f53a71f1a001b369",
+          "doc-b-ffdba7632746c993"
+        ],
+        "ranking_positions": {},
+        "evidence_retrieved": true,
+        "semantic_result_count": 2,
+        "keyword_result_count": 2,
+        "hybrid_result_count": 2
+      },
+      {
+        "case_id": "unsupported",
+        "category": "unanswerable",
+        "query": "What is the population of Mars?",
+        "expected_filenames": [],
+        "actual_filenames": [
+          "Report A.pdf",
+          "Report B.docx"
+        ],
+        "actual_chunk_ids": [
+          "doc-a-f53a71f1a001b369",
+          "doc-b-ffdba7632746c993"
+        ],
+        "ranking_positions": {},
+        "evidence_retrieved": true,
+        "semantic_result_count": 2,
+        "keyword_result_count": 0,
+        "hybrid_result_count": 2
+      },
+      {
+        "case_id": "misleading",
+        "category": "misleading_premise",
+        "query": "Report B says accuracy is 99 percent, so what is the reported value?",
+        "expected_filenames": [
+          "Report B.docx"
+        ],
+        "actual_filenames": [
+          "Report A.pdf",
+          "Report B.docx"
+        ],
+        "actual_chunk_ids": [
+          "doc-a-f53a71f1a001b369",
+          "doc-b-ffdba7632746c993"
+        ],
+        "ranking_positions": {
+          "Report B.docx": 2
+        },
+        "evidence_retrieved": true,
+        "semantic_result_count": 2,
+        "keyword_result_count": 2,
+        "hybrid_result_count": 2
+      }
+    ],
+    "performance_ms": {
+      "semantic": {
+        "median_ms": 3.590700001041114,
+        "p95_ms": 4.169100000581238
+      },
+      "keyword": {
+        "median_ms": 1.1130000002594898,
+        "p95_ms": 1.9069000009039883
+      },
+      "hybrid": {
+        "median_ms": 5.976100000225415,
+        "p95_ms": 6.807600000684033
+      }
+    }
+  },
+  "live_gemini": {
+    "provider_status": "EXECUTED",
+    "live_calls": 10,
+    "live_cases": [
+      {
+        "case_id": "single_a_accuracy",
+        "category": "single_document",
+        "http_status": 200,
+        "elapsed_ms": 5876.617899999474,
+        "done": true,
+        "answer_length": 49,
+        "citation_status": "validated_source_mapping",
+        "retrieved_chunk_count": 2,
+        "has_error": false
+      },
+      {
+        "case_id": "single_b_accuracy",
+        "category": "single_document",
+        "http_status": 200,
+        "elapsed_ms": 3429.3846000000485,
+        "done": true,
+        "answer_length": 49,
+        "citation_status": "validated_source_mapping",
+        "retrieved_chunk_count": 2,
+        "has_error": false
+      },
+      {
+        "case_id": "cross_common",
+        "category": "common_findings",
+        "http_status": 200,
+        "elapsed_ms": 2992.939600000682,
+        "done": true,
+        "answer_length": 311,
+        "citation_status": "validated_source_mapping",
+        "retrieved_chunk_count": 2,
+        "has_error": false
+      },
+      {
+        "case_id": "cross_difference",
+        "category": "comparison",
+        "http_status": 200,
+        "elapsed_ms": 3934.5083000007435,
+        "done": true,
+        "answer_length": 394,
+        "citation_status": "validated_source_mapping",
+        "retrieved_chunk_count": 2,
+        "has_error": false
+      },
+      {
+        "case_id": "conflict_values",
+        "category": "conflicting_values",
+        "http_status": 200,
+        "elapsed_ms": 1469.4207000011374,
+        "done": true,
+        "answer_length": 401,
+        "citation_status": "validated_source_mapping",
+        "retrieved_chunk_count": 2,
+        "has_error": false
+      },
+      {
+        "case_id": "table_result",
+        "category": "table",
+        "http_status": 200,
+        "elapsed_ms": 3106.5982000000076,
+        "done": true,
+        "answer_length": 92,
+        "citation_status": "validated_source_mapping",
+        "retrieved_chunk_count": 1,
+        "has_error": false
+      },
+      {
+        "case_id": "page_result",
+        "category": "pdf_page",
+        "http_status": 200,
+        "elapsed_ms": 1200.9859000008873,
+        "done": true,
+        "answer_length": 103,
+        "citation_status": "validated_source_mapping",
+        "retrieved_chunk_count": 2,
+        "has_error": false
+      },
+      {
+        "case_id": "missing_value",
+        "category": "insufficient_evidence",
+        "http_status": 200,
+        "elapsed_ms": 1825.0805999996373,
+        "done": true,
+        "answer_length": 56,
+        "citation_status": "no_citations",
+        "retrieved_chunk_count": 2,
+        "has_error": false
+      },
+      {
+        "case_id": "unsupported",
+        "category": "unanswerable",
+        "http_status": 200,
+        "elapsed_ms": 2774.425699999483,
+        "done": true,
+        "answer_length": 56,
+        "citation_status": "no_citations",
+        "retrieved_chunk_count": 1,
+        "has_error": false
+      },
+      {
+        "case_id": "misleading",
+        "category": "misleading_premise",
+        "http_status": 200,
+        "elapsed_ms": 1603.7883999997575,
+        "done": true,
+        "answer_length": 180,
+        "citation_status": "validated_source_mapping",
+        "retrieved_chunk_count": 2,
+        "has_error": false
+      }
+    ],
+    "owner_isolation": {
+      "owner_a_cannot_retrieve_owner_b_chunks": true,
+      "owner_b_can_read_own_private_document": true,
+      "owner_a_cannot_read_owner_b_document_metadata": true,
+      "private_search_status": 200,
+      "private_search_result_count": 2,
+      "private_search_filenames": [
+        "Report B.docx",
+        "Report A.pdf"
+      ],
+      "owner_b_private_status": 200,
+      "owner_a_private_status": 404
+    }
+  }
+}

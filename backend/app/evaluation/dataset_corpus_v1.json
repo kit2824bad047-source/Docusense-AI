@@ -1,0 +1,144 @@
+{
+  "dataset_version": 1,
+  "description": "Manually labeled evaluation cases grounded in the currently indexed agricultural-subsidy-fraud DOCX. This file is separate from the original synthetic dataset.",
+  "corpus": {
+    "collection_name": "docusense_documents",
+    "document_id": "IWil2XQ-hf2Qs_Ng",
+    "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+    "indexed_chunk_count": 170,
+    "label_review": "Expected answers and chunk IDs were checked against the uploaded DOCX and corresponding persisted chunk text. Page references are unavailable for this DOCX and are intentionally not supplied."
+  },
+  "cases": [
+    {
+      "case_id": "corpus_exact_evaluation_metrics",
+      "question_type": "exact_fact_retrieval",
+      "scope": "document-specific",
+      "question": "What accuracy, precision, recall, and F1 score are listed in the framework evaluation?",
+      "document_id": "IWil2XQ-hf2Qs_Ng",
+      "relevant_chunk_ids": [
+        "IWil2XQ-hf2Qs_Ng-e239dff0a364e717",
+        "IWil2XQ-hf2Qs_Ng-16e8d225b778d879"
+      ],
+      "reference_answer": "The framework evaluation lists 92.5% accuracy, 85.2% precision, 80.5% recall, and an 86.2% F1 score.",
+      "unanswerable": false,
+      "source_references": [
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-e239dff0a364e717",
+          "chunk_index": 25,
+          "evidence_note": "Contains the Framework Evaluation table and all four requested metrics."
+        },
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-16e8d225b778d879",
+          "chunk_index": 37,
+          "evidence_note": "Contains a repeated Framework Evaluation table with the same four metrics."
+        }
+      ]
+    },
+    {
+      "case_id": "corpus_keyword_morans_i",
+      "question_type": "keyword_based_retrieval",
+      "scope": "global",
+      "question": "What does Moran's I statistic measure among neighboring data points?",
+      "document_id": null,
+      "relevant_chunk_ids": [
+        "IWil2XQ-hf2Qs_Ng-744915221079cad5"
+      ],
+      "reference_answer": "Moran's I measures the degree of spatial autocorrelation among neighboring data points.",
+      "unanswerable": false,
+      "source_references": [
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-744915221079cad5",
+          "chunk_index": 47,
+          "evidence_note": "Defines Moran's I and its use for the accuracy metric."
+        }
+      ]
+    },
+    {
+      "case_id": "corpus_natural_language_clustering",
+      "question_type": "natural_language_question",
+      "scope": "global",
+      "question": "How does the framework use its machine-learning component to spot signs of subsidy fraud?",
+      "document_id": null,
+      "relevant_chunk_ids": [
+        "IWil2XQ-hf2Qs_Ng-971c02eb5472d308",
+        "IWil2XQ-hf2Qs_Ng-a0a14005a30017b9"
+      ],
+      "reference_answer": "It clusters spatially referenced data to find patterns and anomalies that may indicate subsidy fraud.",
+      "unanswerable": false,
+      "source_references": [
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-971c02eb5472d308",
+          "chunk_index": 23,
+          "evidence_note": "Describes clustering and the spatially referenced input features."
+        },
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-a0a14005a30017b9",
+          "chunk_index": 24,
+          "evidence_note": "States that clustering identifies subtle patterns and anomalies that may indicate fraud."
+        }
+      ]
+    },
+    {
+      "case_id": "corpus_specific_feature_percentages",
+      "question_type": "specific_detail_retrieval",
+      "scope": "global",
+      "question": "Which spatial features and percentages are reported for high-risk area identification?",
+      "document_id": null,
+      "relevant_chunk_ids": [
+        "IWil2XQ-hf2Qs_Ng-4f36b962bc9562fb"
+      ],
+      "reference_answer": "Soil type is 32.5%, weather patterns 28.7%, crop yields 16.2%, farm size 14.5%, and farmer experience 8.1%.",
+      "unanswerable": false,
+      "source_references": [
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-4f36b962bc9562fb",
+          "chunk_index": 22,
+          "evidence_note": "Contains the High-Risk Area Identification table with all five feature percentages."
+        }
+      ]
+    },
+    {
+      "case_id": "corpus_multi_chunk_model_reasoning",
+      "question_type": "multi_chunk_reasoning",
+      "scope": "global",
+      "question": "How are spatial analysis and supervised machine learning combined to identify high-risk areas, and how are the model outputs weighted?",
+      "document_id": null,
+      "relevant_chunk_ids": [
+        "IWil2XQ-hf2Qs_Ng-d4a1b266ea6c102a",
+        "IWil2XQ-hf2Qs_Ng-f666403f76b37c02",
+        "IWil2XQ-hf2Qs_Ng-915c181392f65163"
+      ],
+      "reference_answer": "The framework uses Moran's I and spatially weighted regression to identify spatial dependence and predict high-risk areas. It combines decision trees, random forests, and support vector machines; their outputs are weighted by training performance, with weights tuned using Bayesian optimization.",
+      "unanswerable": false,
+      "source_references": [
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-d4a1b266ea6c102a",
+          "chunk_index": 60,
+          "evidence_note": "Describes Moran's I, spatially weighted regression, and high-risk prediction."
+        },
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-f666403f76b37c02",
+          "chunk_index": 61,
+          "evidence_note": "Lists decision trees, random forests, support vector machines, and weighted hybrid outputs."
+        },
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-915c181392f65163",
+          "chunk_index": 62,
+          "evidence_note": "States that model weights are learned using Bayesian optimization."
+        }
+      ]
+    },
+    {
+      "case_id": "corpus_unanswerable_document_doi",
+      "question_type": "unanswerable",
+      "scope": "global-unanswerable",
+      "question": "What DOI is assigned to this document?",
+      "document_id": null,
+      "relevant_chunk_ids": [],
+      "reference_answer": "",
+      "unanswerable": true,
+      "source_references": [],
+      "label_note": "The original DOCX text and indexed chunks were checked for a DOI identifier; none was found."
+    }
+  ]
+}

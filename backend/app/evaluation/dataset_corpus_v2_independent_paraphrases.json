@@ -1,0 +1,145 @@
+{
+  "dataset_version": 1,
+  "description": "Independently worded, manually reviewed paraphrases grounded in the persisted agricultural-subsidy-fraud corpus.",
+  "corpus": {
+    "collection_name": "docusense_documents",
+    "document_id": "IWil2XQ-hf2Qs_Ng",
+    "filename": "A HYBRID AI FRAMEWORK FOR AGRICULTURAL SUBSIDY FRAUD DETECTION-OG (1).docx",
+    "indexed_chunk_count": 170,
+    "page_references_available": false
+  },
+  "label_review": "Each answerable query and expected chunk ID was checked against the persisted chunk text, independently of the original question wording. The unanswerable DOI query was checked against all 170 persisted chunks; no DOI mention or DOI-formatted identifier was found.",
+  "cases": [
+    {
+      "case_id": "v2_metrics_paraphrase",
+      "question_type": "exact_fact_paraphrase",
+      "scope": "document-specific",
+      "question": "What values does the framework report for accuracy, precision, recall, and its F1 score?",
+      "document_id": "IWil2XQ-hf2Qs_Ng",
+      "relevant_chunk_ids": [
+        "IWil2XQ-hf2Qs_Ng-e239dff0a364e717",
+        "IWil2XQ-hf2Qs_Ng-16e8d225b778d879"
+      ],
+      "reference_answer": "The framework reports 92.5% accuracy, 85.2% precision, 80.5% recall, and an 86.2% F1 score.",
+      "unanswerable": false,
+      "source_references": [
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-e239dff0a364e717",
+          "chunk_index": 25,
+          "evidence_note": "Persisted Framework Evaluation table lists all four values."
+        },
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-16e8d225b778d879",
+          "chunk_index": 37,
+          "evidence_note": "A second persisted Framework Evaluation table repeats all four values."
+        }
+      ]
+    },
+    {
+      "case_id": "v2_morans_i_paraphrase",
+      "question_type": "keyword_paraphrase",
+      "scope": "global",
+      "question": "How does Moran's I describe the relationship between observations that are close together?",
+      "document_id": null,
+      "relevant_chunk_ids": [
+        "IWil2XQ-hf2Qs_Ng-744915221079cad5"
+      ],
+      "reference_answer": "Moran's I measures spatial autocorrelation among neighboring data points.",
+      "unanswerable": false,
+      "source_references": [
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-744915221079cad5",
+          "chunk_index": 47,
+          "evidence_note": "Persisted text explicitly defines Moran's I as spatial autocorrelation among neighboring data points."
+        }
+      ]
+    },
+    {
+      "case_id": "v2_clustering_paraphrase",
+      "question_type": "natural_language_paraphrase",
+      "scope": "global",
+      "question": "How can clustering agricultural location data reveal patterns or anomalies that could point to subsidy fraud?",
+      "document_id": null,
+      "relevant_chunk_ids": [
+        "IWil2XQ-hf2Qs_Ng-971c02eb5472d308",
+        "IWil2XQ-hf2Qs_Ng-a0a14005a30017b9"
+      ],
+      "reference_answer": "The framework clusters spatially referenced farm data to identify patterns and anomalies that may indicate subsidy fraud.",
+      "unanswerable": false,
+      "source_references": [
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-971c02eb5472d308",
+          "chunk_index": 23,
+          "evidence_note": "Persisted text says the machine-learning component uses a clustering algorithm on spatially referenced farm data to identify patterns and anomalies."
+        },
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-a0a14005a30017b9",
+          "chunk_index": 24,
+          "evidence_note": "Adjacent persisted text says clustering identifies subtle patterns and anomalies that may indicate subsidy fraud."
+        }
+      ]
+    },
+    {
+      "case_id": "v2_feature_breakdown_paraphrase",
+      "question_type": "specific_detail_paraphrase",
+      "scope": "global",
+      "question": "Which farm and climate inputs contribute to the high-risk-area percentage breakdown?",
+      "document_id": null,
+      "relevant_chunk_ids": [
+        "IWil2XQ-hf2Qs_Ng-4f36b962bc9562fb"
+      ],
+      "reference_answer": "The table lists soil type (32.5%), weather patterns (28.7%), crop yields (16.2%), farm size (14.5%), and farmer experience (8.1%).",
+      "unanswerable": false,
+      "source_references": [
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-4f36b962bc9562fb",
+          "chunk_index": 22,
+          "evidence_note": "Persisted High-Risk Area Identification table contains the five feature percentages."
+        }
+      ]
+    },
+    {
+      "case_id": "v2_spatial_ml_reasoning_paraphrase",
+      "question_type": "multi_chunk_reasoning_paraphrase",
+      "scope": "global",
+      "question": "How does spatial autocorrelation analysis work alongside the classifier ensemble, and how are the model weights selected?",
+      "document_id": null,
+      "relevant_chunk_ids": [
+        "IWil2XQ-hf2Qs_Ng-d4a1b266ea6c102a",
+        "IWil2XQ-hf2Qs_Ng-f666403f76b37c02",
+        "IWil2XQ-hf2Qs_Ng-915c181392f65163"
+      ],
+      "reference_answer": "The framework uses Moran's I and spatially weighted regression to identify spatial dependence and predict high-risk areas. It combines decision trees, random forests, and support vector machines; their weights are based on training performance and tuned using Bayesian optimization.",
+      "unanswerable": false,
+      "source_references": [
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-d4a1b266ea6c102a",
+          "chunk_index": 60,
+          "evidence_note": "Persisted text describes Moran's I, spatial autocorrelation, spatially weighted regression, and high-risk prediction."
+        },
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-f666403f76b37c02",
+          "chunk_index": 61,
+          "evidence_note": "Persisted text lists the supervised classifier ensemble and says its outputs are weighted by training performance."
+        },
+        {
+          "chunk_id": "IWil2XQ-hf2Qs_Ng-915c181392f65163",
+          "chunk_index": 62,
+          "evidence_note": "Persisted text says Bayesian optimization learns the model weights."
+        }
+      ]
+    },
+    {
+      "case_id": "v2_unanswerable_doi_paraphrase",
+      "question_type": "unanswerable_paraphrase",
+      "scope": "global-unanswerable",
+      "question": "Which DOI can I cite for this article?",
+      "document_id": null,
+      "relevant_chunk_ids": [],
+      "reference_answer": "",
+      "unanswerable": true,
+      "source_references": [],
+      "label_note": "The full persisted text of all 170 chunks was checked for DOI mentions and DOI-formatted identifiers; none were found."
+    }
+  ]
+}

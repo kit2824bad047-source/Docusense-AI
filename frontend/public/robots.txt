@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Allow: /login
+Allow: /register
+Allow: /privacy
+Disallow: /workspace
+Disallow: /chat
+Disallow: /account

@@ -1,0 +1,16 @@
+.env
+.env.*
+.venv
+venv
+__pycache__
+**/__pycache__
+*.py[cod]
+.pytest_cache
+.mypy_cache
+.ruff_cache
+tests
+uploads
+chroma_db
+backend
+app/evaluation/reports
+app/evaluation/*.json

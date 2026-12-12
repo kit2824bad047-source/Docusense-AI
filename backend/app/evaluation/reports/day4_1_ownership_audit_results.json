@@ -1,0 +1,189 @@
+{
+  "audit": "Day 4.1 ownership isolation",
+  "disposable_data_only": true,
+  "live_gemini_calls": 0,
+  "owner_a": "Owner A (disposable test account)",
+  "owner_b": "Owner B (disposable test account)",
+  "production_chroma_accessed": false,
+  "temporary_chroma_vector_count_before": 3,
+  "temporary_chroma_vector_count_after": 3,
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "case": "semantic retrieval",
+      "authenticated_user": "Owner A",
+      "requested_scope": "all authorized documents; query targets Owner B's marker",
+      "http_status": "N/A (service-level; no semantic-only route beyond vector API)",
+      "returned_document_ids": [
+        "doc-owner-a"
+      ],
+      "returned_filenames": [
+        "Owner A Notes.txt"
+      ],
+      "returned_chunk_ids": [
+        "chunk-owner-a-0"
+      ],
+      "expected_result": "No Owner B document or chunk",
+      "actual_result": "Owner B content absent"
+    },
+    {
+      "case": "BM25 keyword retrieval",
+      "authenticated_user": "Owner A",
+      "requested_scope": "all authorized documents; exact Owner B-only marker",
+      "http_status": "N/A (service-level; no standalone BM25 HTTP route)",
+      "returned_document_ids": [],
+      "returned_filenames": [],
+      "returned_chunk_ids": [],
+      "expected_result": "Empty result; no Owner B document or chunk",
+      "actual_result": "Empty authorized result"
+    },
+    {
+      "case": "hybrid fusion and reranking",
+      "authenticated_user": "Owner A",
+      "requested_scope": "all authorized documents; semantic + keyword + local reranker",
+      "http_status": "N/A (service-level; no standalone hybrid HTTP route)",
+      "returned_document_ids": [
+        "doc-owner-a"
+      ],
+      "returned_filenames": [
+        "Owner A Notes.txt"
+      ],
+      "returned_chunk_ids": [
+        "chunk-owner-a-0"
+      ],
+      "expected_result": "Owner B absent before and after fusion/reranking",
+      "actual_result": "Owner B absent at fusion/reranking"
+    },
+    {
+      "case": "adjacent chunk expansion",
+      "authenticated_user": "Owner A",
+      "requested_scope": "attempt expansion from Owner B seed under Owner A filter",
+      "http_status": "N/A (service-level; no separate HTTP route)",
+      "returned_document_ids": [],
+      "returned_filenames": [],
+      "returned_chunk_ids": [],
+      "expected_result": "No Owner B adjacent chunk",
+      "actual_result": "No adjacent private chunk returned"
+    },
+    {
+      "case": "authenticated semantic search API",
+      "authenticated_user": "Owner A",
+      "requested_scope": "all authorized documents",
+      "http_status": 200,
+      "returned_document_ids": [
+        "doc-owner-a"
+      ],
+      "returned_filenames": [
+        "Owner A Notes.txt"
+      ],
+      "returned_chunk_ids": [
+        "chunk-owner-a-0"
+      ],
+      "expected_result": "HTTP 200 with no Owner B document or chunk",
+      "actual_result": "Owner B absent"
+    },
+    {
+      "case": "selected-document mode (unauthorized document)",
+      "authenticated_user": "Owner A",
+      "requested_scope": "selected document doc-owner-b",
+      "http_status": 404,
+      "returned_document_ids": [],
+      "returned_filenames": [],
+      "returned_chunk_ids": [],
+      "expected_result": "HTTP 404; retrieval does not begin",
+      "actual_result": "Access denied"
+    },
+    {
+      "case": "selected-document mode (authorized document)",
+      "authenticated_user": "Owner A",
+      "requested_scope": "selected document doc-owner-a",
+      "http_status": 200,
+      "returned_document_ids": [
+        "doc-owner-a"
+      ],
+      "returned_filenames": [
+        "Owner A Notes.txt"
+      ],
+      "returned_chunk_ids": [
+        "chunk-owner-a-0"
+      ],
+      "expected_result": "HTTP 200; only Owner A source metadata/content",
+      "actual_result": "Only Owner A source returned"
+    },
+    {
+      "case": "all-authorized-documents context, prompt, and SSE",
+      "authenticated_user": "Owner A",
+      "requested_scope": "all documents owned by Owner A",
+      "http_status": 200,
+      "returned_document_ids": [
+        "doc-owner-a"
+      ],
+      "returned_filenames": [
+        "Owner A Notes.txt"
+      ],
+      "returned_chunk_ids": [
+        "chunk-owner-a-0"
+      ],
+      "expected_result": "Only Owner A source in context/prompt/SSE; no Owner B marker",
+      "actual_result": "Owner B source/content absent from context, captured prompt, and SSE"
+    },
+    {
+      "case": "direct document metadata access",
+      "authenticated_user": "Owner A",
+      "requested_scope": "document doc-owner-b",
+      "http_status": 404,
+      "returned_document_ids": [],
+      "returned_filenames": [],
+      "returned_chunk_ids": [],
+      "expected_result": "HTTP 404 with no Owner B metadata",
+      "actual_result": "Access denied"
+    },
+    {
+      "case": "unauthorized document deletion",
+      "authenticated_user": "Owner A",
+      "requested_scope": "delete document doc-owner-b",
+      "http_status": 404,
+      "returned_document_ids": [],
+      "returned_filenames": [],
+      "returned_chunk_ids": [],
+      "expected_result": "HTTP 404; Owner B metadata and vectors remain",
+      "actual_result": "Deletion denied; Owner B record and vectors remain"
+    },
+    {
+      "case": "Owner B access to own document",
+      "authenticated_user": "Owner B",
+      "requested_scope": "document metadata and semantic retrieval for doc-owner-b",
+      "http_status": 200,
+      "returned_document_ids": [
+        "doc-owner-b"
+      ],
+      "returned_filenames": [
+        "Owner B Private.txt"
+      ],
+      "returned_chunk_ids": [
+        "chunk-owner-b-0",
+        "chunk-owner-b-1"
+      ],
+      "expected_result": "HTTP 200; Owner B document/chunks available",
+      "actual_result": "Own metadata and chunks available"
+    },
+    {
+      "case": "Owner B BM25 access to own document",
+      "authenticated_user": "Owner B",
+      "requested_scope": "all authorized documents; exact Owner B-only marker",
+      "http_status": "N/A (service-level; no standalone BM25 HTTP route)",
+      "returned_document_ids": [
+        "doc-owner-b"
+      ],
+      "returned_filenames": [
+        "Owner B Private.txt"
+      ],
+      "returned_chunk_ids": [
+        "chunk-owner-b-0"
+      ],
+      "expected_result": "Owner B chunks available",
+      "actual_result": "Own chunks available"
+    }
+  ],
+  "failed_cases": []
+}

@@ -1,0 +1,5 @@
+DocuSense synthetic TXT validation record.
+Fixture code: TXT-CEDAR-614.
+For this fictional exercise, the Juniper support team routes priority-seven notices to the Cedar desk.
+The next review checkpoint is 14:30 UTC.
+This invented content is exclusively for isolated retrieval validation.

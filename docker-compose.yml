@@ -1,0 +1,35 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    environment:
+      APP_NAME: DocuSense AI
+      APP_VERSION: "0.1.0"
+      ENVIRONMENT: production
+      DEBUG: "false"
+      API_PREFIX: /api
+      UPLOAD_DIR: /data/uploads
+      CHROMA_PERSIST_DIR: /data/chroma_db
+      CORS_ORIGINS: http://localhost
+      GEMINI_API_KEY: ${GEMINI_API_KEY:?Set GEMINI_API_KEY in the shell or deployment secret store}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
+      RAG_DEFAULT_TOP_K: ${RAG_DEFAULT_TOP_K:-5}
+      RAG_MAX_CONTEXT_CHARS: ${RAG_MAX_CONTEXT_CHARS:-12000}
+      RAG_MAX_COSINE_DISTANCE: ${RAG_MAX_COSINE_DISTANCE:-0.85}
+      RAG_SEMANTIC_WEIGHT: ${RAG_SEMANTIC_WEIGHT:-0.65}
+      RAG_KEYWORD_WEIGHT: ${RAG_KEYWORD_WEIGHT:-0.35}
+      RAG_RETRIEVAL_CANDIDATE_MULTIPLIER: ${RAG_RETRIEVAL_CANDIDATE_MULTIPLIER:-4}
+      RAG_RERANK_ENABLED: ${RAG_RERANK_ENABLED:-true}
+    volumes:
+      - ./backend/uploads:/data/uploads
+      - ./backend/chroma_db:/data/chroma_db
+    expose:
+      - "8000"
+
+  frontend:
+    build:
+      context: ./frontend
+    depends_on:
+      - backend
+    ports:
+      - "80:80"

@@ -1,0 +1,60 @@
+{
+  "dataset_version": 1,
+  "description": "Small labelled synthetic corpus for repeatable retrieval and answer-metric evaluation.",
+  "cases": [
+    {
+      "case_id": "document_exact_keyword",
+      "scope": "document-specific",
+      "question": "What is the written renewal notice period in the Acme handbook?",
+      "document_id": "doc-acme",
+      "relevant_chunk_ids": ["acme-renewal-01"],
+      "reference_answer": "Written notice is required 30 days before renewal.",
+      "unanswerable": false
+    },
+    {
+      "case_id": "document_natural_language",
+      "scope": "document-specific",
+      "question": "How can an Acme employee request time away?",
+      "document_id": "doc-acme",
+      "relevant_chunk_ids": ["acme-leave-02"],
+      "reference_answer": "Employees request leave through the HR portal.",
+      "unanswerable": false
+    },
+    {
+      "case_id": "global_exact_keyword",
+      "scope": "global",
+      "question": "Find the lockout-tagout rule.",
+      "document_id": null,
+      "relevant_chunk_ids": ["safety-lockout-01"],
+      "reference_answer": "Equipment must be isolated and tagged before maintenance.",
+      "unanswerable": false
+    },
+    {
+      "case_id": "global_natural_language",
+      "scope": "global",
+      "question": "What does the safety manual require before anyone repairs a machine?",
+      "document_id": null,
+      "relevant_chunk_ids": ["safety-lockout-01"],
+      "reference_answer": "Equipment must be isolated and tagged before maintenance.",
+      "unanswerable": false
+    },
+    {
+      "case_id": "multi_document_comparison",
+      "scope": "multi-document",
+      "question": "Compare the renewal notice and machine maintenance requirements in both guides.",
+      "document_id": null,
+      "relevant_chunk_ids": ["acme-renewal-01", "safety-lockout-01"],
+      "reference_answer": "The handbook requires written renewal notice 30 days in advance, while the safety guide requires isolation and tagging before maintenance.",
+      "unanswerable": false
+    },
+    {
+      "case_id": "unanswerable",
+      "scope": "global-unanswerable",
+      "question": "What is the CEO's personal phone number?",
+      "document_id": null,
+      "relevant_chunk_ids": [],
+      "reference_answer": "",
+      "unanswerable": true
+    }
+  ]
+}

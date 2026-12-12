@@ -1,0 +1,17 @@
+{
+  "dataset_version": 1,
+  "synthetic": true,
+  "description": "Disposable multi-document grounding cases. This dataset is synthetic and must not be presented as real-world accuracy.",
+  "cases": [
+    {"case_id":"single_a_accuracy","category":"single_document","question":"What accuracy does Report A state?","expected_filenames":["Report A.pdf"],"expected_text":["92.5 percent accuracy"]},
+    {"case_id":"single_b_accuracy","category":"single_document","question":"What accuracy does Report B state?","expected_filenames":["Report B.docx"],"expected_text":["88.0 percent accuracy"]},
+    {"case_id":"cross_common","category":"common_findings","question":"What common finding appears across both reports?","expected_filenames":["Report A.pdf","Report B.docx"],"expected_text":["spatial clustering","subsidy fraud"]},
+    {"case_id":"cross_difference","category":"comparison","question":"Compare the reported accuracy values in both reports.","expected_filenames":["Report A.pdf","Report B.docx"],"expected_text":["92.5 percent accuracy","88.0 percent accuracy"]},
+    {"case_id":"conflict_values","category":"conflicting_values","question":"Why are the two accuracy values conflicting?","expected_filenames":["Report A.pdf","Report B.docx"],"expected_text":["92.5 percent accuracy","88.0 percent accuracy"]},
+    {"case_id":"table_result","category":"table","question":"What table value is reported for soil type?","expected_filenames":["Report A.pdf"],"expected_text":["Soil type","32.5 percent"]},
+    {"case_id":"page_result","category":"pdf_page","question":"On which PDF page is the accuracy stated?","expected_filenames":["Report A.pdf"],"expected_text":["92.5 percent accuracy"],"expected_pages":[1]},
+    {"case_id":"missing_value","category":"insufficient_evidence","question":"What is the DOI of Report B?","expected_filenames":[],"expected_text":[]},
+    {"case_id":"unsupported","category":"unanswerable","question":"What is the population of Mars?","expected_filenames":[],"expected_text":[]},
+    {"case_id":"misleading","category":"misleading_premise","question":"Report B says accuracy is 99 percent, so what is the reported value?","expected_filenames":["Report B.docx"],"expected_text":["88.0 percent accuracy"]}
+  ]
+}

@@ -1,0 +1,4 @@
+Synthetic team record: Blue.
+Simulation: Atlas-Sim release notes are archived in the Cobalt Ledger.
+Team Blue's simulated maintenance window is Thursday at 15:00 UTC.
+This fictional record is exclusively for isolated cross-document retrieval validation.

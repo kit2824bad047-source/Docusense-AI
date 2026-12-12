@@ -1,0 +1,71 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: production
+    init: true
+    restart: unless-stopped
+    stop_grace_period: 70s
+    environment:
+      APP_NAME: DocuSense AI
+      APP_VERSION: "0.1.0"
+      ENVIRONMENT: production
+      DEBUG: "false"
+      API_PREFIX: /api
+      UPLOAD_DIR: /data/uploads
+      CHROMA_PERSIST_DIR: /data/chroma_db
+      CORS_ORIGINS: ${CORS_ORIGINS:?Set the exact HTTPS frontend origin}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:?Set GEMINI_API_KEY using a protected secret source}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
+      HF_HOME: /home/app/.cache/huggingface
+      RAG_DEFAULT_TOP_K: ${RAG_DEFAULT_TOP_K:-5}
+      RAG_MAX_CONTEXT_CHARS: ${RAG_MAX_CONTEXT_CHARS:-12000}
+      RAG_MAX_COSINE_DISTANCE: ${RAG_MAX_COSINE_DISTANCE:-0.85}
+      RAG_SEMANTIC_WEIGHT: ${RAG_SEMANTIC_WEIGHT:-0.65}
+      RAG_KEYWORD_WEIGHT: ${RAG_KEYWORD_WEIGHT:-0.35}
+      RAG_RETRIEVAL_CANDIDATE_MULTIPLIER: ${RAG_RETRIEVAL_CANDIDATE_MULTIPLIER:-4}
+      RAG_RERANK_ENABLED: ${RAG_RERANK_ENABLED:-true}
+      AUTH_RATE_LIMIT_WINDOW_SECONDS: ${AUTH_RATE_LIMIT_WINDOW_SECONDS:-900}
+      AUTH_RATE_LIMIT_MAX_REQUESTS: ${AUTH_RATE_LIMIT_MAX_REQUESTS:-5}
+    volumes:
+      - docusense_uploads:/data/uploads
+      - docusense_chroma:/data/chroma_db
+      - docusense_hf_cache:/home/app/.cache/huggingface
+    expose:
+      - "8000"
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: /api
+    init: true
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "${FRONTEND_BIND_ADDRESS:-127.0.0.1}:${FRONTEND_HTTP_PORT:-8080}:80"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  docusense_uploads:
+  docusense_chroma:
+  docusense_hf_cache:

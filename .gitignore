@@ -1,0 +1,63 @@
+# ==============================================================================
+# DocuSense AI - Git Ignore Rules
+# ==============================================================================
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+backend/venv/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables (never commit real secrets)
+.env
+.env.*
+!.env.example
+!.env.production.example
+!**/.env.example
+!**/.env.production.example
+
+# Uploaded documents & local storage
+uploads/
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# ChromaDB vector store data
+chroma_db/
+backend/chroma_db/*
+!backend/chroma_db/.gitkeep
+*.sqlite3
+*.db
+
+# Frontend build outputs
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor & OS metadata
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
